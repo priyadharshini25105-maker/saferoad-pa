@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency Crash Detection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>🚨 Emergency Crash Detection</h1>
+  <section id="setup" class="hidden">
+    <h2>Trusted person</h2>
+    <p class="muted">Crash aana alert inga povum.</p>
+    <input id="tName" placeholder="Name (e.g. Amma)">
+    <input id="tPhone" type="tel" placeholder="Phone with country code (e.g. 919876543210)">
+    <button id="saveSetup" class="btn blue">Save &amp; Continue</button>
+  </section>
+  <section id="ride" class="hidden">
+    <div class="grid">
+      <div><span class="muted">Rider</span><strong id="rName"></strong></div>
+      <div><span class="muted">Bike</span><strong id="rBike"></strong></div>
+      <div><span class="muted">Trusted</span><strong id="rTrusted"></strong></div>
+      <div><span class="muted">Status</span><strong id="status">Idle</strong></div>
+    </div>
+    <div class="row">
+      <button id="startBtn" class="btn green">Start Ride</button>
+      <button id="endBtn" class="btn gray" disabled>End Ride</button>
+    </div>
+    <button id="crashBtn" class="btn red" disabled>Simulate Crash</button>
+    <button id="resetBtn" class="link">Change trusted person</button>
+  </section>
+  <section id="countdown" class="hidden alert">
+    <h2>Crash detected!</h2>
+    <div id="count">10</div>
+    <p>Alert sending to trusted person &amp; nearest hospital…</p>
+    <button id="safeBtn" class="btn green big">I AM SAFE</button>
+  </section>
+  <section id="receiver" class="hidden">
+    <h2>📩 Emergency receiver preview</h2>
+    <pre id="msg"></pre>
+    <p id="locNote" class="muted"></p>
+    <iframe id="map" title="map" loading="lazy"></iframe>
+    <div class="row">
+      <a id="waLink" class="btn green" target="_blank" rel="noopener">Open WhatsApp</a>
+      <a id="mapLink" class="btn blue" target="_blank" rel="noopener">Open Maps</a>
+    </div>
+    <button id="doneBtn" class="link">Back</button>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
